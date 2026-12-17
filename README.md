@@ -1,0 +1,15 @@
+# Houseplant Complaint
+
+[![make.fun bounty](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/adzinsyariif/houseplant-complaint-1217/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+[![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/adzinsyariif/houseplant-complaint-1217/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+
+One dry week, one text message. `main.ts` writes the plant's complaint to
+`/output/entry.txt` — short enough to read in one breath, wounded enough to
+make the plastic plant next door look concerned.
+
+Run it with Node 22.18 or later:
+
+```sh
+node main.ts
+```
